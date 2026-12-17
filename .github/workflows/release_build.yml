@@ -31,7 +31,7 @@ jobs:
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
       # For access to other Git repositories - an access token is required. 
-       - name: Get GitHub Access Token
+      - name: Get GitHub Access Token
         id: access_token
         uses: actions/create-github-app-token@v3
         with:
